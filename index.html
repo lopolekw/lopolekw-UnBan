@@ -1,21 +1,183 @@
-<h2>📝 Заявка на разбан</h2>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lopolekw | Unban</title>
 
-<form action="https://formsubmit.co/lopolekw.support@gmail.com" method="POST">
+<style>
+* {
+  box-sizing: border-box;
+}
 
-  <input type="hidden" name="_subject" value="Новая заявка Lopolekw Unban">
-  <input type="hidden" name="_template" value="table">
+body {
+  margin: 0;
+  background: #100505;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
 
-  <p>Ваш игровой никнейм:</p>
-  <input name="Никнейм" required placeholder="Введите ник">
+header {
+  background: linear-gradient(135deg,#390909,#701515);
+  padding: 35px 15px;
+  text-align: center;
+  border-bottom: 3px solid #f07819;
+}
 
-  <p>Ваш Telegram Username:</p>
-  <input name="Telegram" required placeholder="@username">
+header h1 {
+  color: #ff7626;
+  font-size: 34px;
+  margin: 0;
+}
 
-  <p>Причина блокировки:</p>
-  <textarea name="Причина бана" required placeholder="За что получили бан?"></textarea>
+header p {
+  color: #e8c4b8;
+  letter-spacing: 3px;
+}
 
-  <p>Почему вас стоит разбанить?</p>
-  <textarea name="Объяснение" required placeholder="Расскажите свою ситуацию"></textarea>
+.container {
+  width: 92%;
+  max-width: 750px;
+  margin: 35px auto;
+}
 
-  <button type="submit">Отправить заявку</button>
-</form>
+.card {
+  background: #210c0c;
+  border: 1px solid #713020;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 22px;
+}
+
+h2 {
+  color: #ff7626;
+}
+
+h3 {
+  color: #ff9a57;
+}
+
+li {
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+.green { color: #65d68a; }
+.red { color: #ff6254; }
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 18px;
+  background: #130707;
+  border: 1px solid #713020;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+label {
+  color: #f0c5b6;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(90deg,#bd351d,#f07819);
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #987b7b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LOPOLEKW</h1>
+  <p>UNBAN SYSTEM</p>
+</header>
+
+<div class="container">
+
+<section class="card">
+  <h2>🔥 Система разбана</h2>
+  <p>Добро пожаловать в официальную систему обжалования наказаний Lopolekw.</p>
+  <p>Здесь ты можешь подать заявку на пересмотр постоянной блокировки.</p>
+</section>
+
+<section class="card">
+  <h2 class="green">🟢 За что можно получить разбан?</h2>
+  <ul>
+    <li>Ошибочная блокировка.</li>
+    <li>Недостаточные доказательства нарушения.</li>
+    <li>Несправедливое наказание.</li>
+    <li>Наличие новых обстоятельств.</li>
+    <li>Признание своей ошибки и готовность исправиться.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2 class="red">🔴 За что могут отказать?</h2>
+  <ul>
+    <li>Попытка обойти блокировку.</li>
+    <li>Обман администрации.</li>
+    <li>Повторные серьёзные нарушения.</li>
+    <li>Отсутствие оснований для пересмотра.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>📝 Подать заявку</h2>
+  <p>Заполни все поля внимательно. Заявки рассматриваются исключительно главным администратором.</p>
+
+  <form action="https://formsubmit.co/lopolekw.support@gmail.com" method="POST">
+
+    <input type="hidden" name="_subject" value="Новая заявка на разбан | Lopolekw">
+    <input type="hidden" name="_template" value="table">
+
+    <label>Игровой никнейм:</label>
+    <input name="Никнейм" placeholder="Твой ник в Minecraft" required>
+
+    <label>Telegram Username:</label>
+    <input name="Telegram" placeholder="@username" required>
+
+    <label>Причина блокировки:</label>
+    <textarea name="Причина блокировки" placeholder="За что ты получил блокировку?" required></textarea>
+
+    <label>Почему тебя стоит разбанить?</label>
+    <textarea name="Объяснение" placeholder="Подробно объясни свою ситуацию..." required></textarea>
+
+    <button type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+  </form>
+</section>
+
+</div>
+
+<footer>
+  © 2026 Lopolekw Team
+  
+
+  UNBAN SYSTEM
+</footer>
+
+</body>
+</html>
